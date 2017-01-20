@@ -1,3 +1,5 @@
+[![](https://github.com/TitanStudio/NEXUS/raw/master/resources/icons/header.png)](https://xaoxuu.com/nexus)
+
 ## ■ 简介
 
 简单地说，就如同电脑管家+快捷搜索+激活工具集锦+…… 
