@@ -1,0 +1,6 @@
+[![](https://github.com/AesirTitan/NEXUS/raw/master/resources/icons/Header.png)](https://xaoxuu.com/nexus)
+
+
+> 作者链接：**[xaoxuu.com](https://xaoxuu.com)** | **[GitHub](https://github.com/AesirTitan)** | **[JianShu](http://www.jianshu.com/users/8a50e44f862a)** | **[Wiki](https://github.com/TitanStudio/NEXUS/wiki)**  | **[Team](https://github.com/TitanStudio)** 
+
+> 版权声明：作者[@xaoxuu](http://www.jianshu.com/users/8a50e44f862a)乐于分享，转载请注明出处。
