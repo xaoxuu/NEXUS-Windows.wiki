@@ -1,3 +1,5 @@
+![](https://github.com/TitanStudio/NEXUS/raw/v6.3/resources/images/screenshot.png)
+
 ## ■ 简介
 
 简单地说，就如同电脑管家+快捷搜索+激活工具集锦+…… 
@@ -8,4 +10,3 @@ NEXUS（魔枢）意为联接、沟通，在《魔兽》里翻译为魔枢，《
 ## ■ 安装
 
 初次使用可以只安装客户端试用，如果对软件比较满意，可以安装扩展包以实现软件的全部功能
-
